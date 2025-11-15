@@ -6,6 +6,8 @@
 
 一个功能强大的B站直播间管理工具，支持状态监控、弹幕发送、自动问候和录播功能。
 
+如果想要Windows版本的可以去这里：[BAIYUmr_allday_send_tool_v1](https://github.com/BAIYUmeteor/BAIYUmr_allday_send_tool_v1)
+
 ## 📖 功能特性
 
 ### 🎯 核心功能
